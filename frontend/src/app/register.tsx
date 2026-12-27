@@ -177,17 +177,21 @@ if (!/[!@#$%^&*(),.?":{}|<>_\-+=/\\[\]~`;' ]/.test(password)) {
   </Pressable>
 </View>
 
-         <TextInput
-        style={styles.input}
-        placeholder="Enter your full name"
-        placeholderTextColor="#A99CB9"
-        value={name}
-        onChangeText={(text) => {
-        const filteredText = text.replace(/[^a-zA-Z\s]/g, "");
-        setName(filteredText);
-        }}
-        autoCapitalize="words"
-        />
+          <Text style={styles.label}>Full Name</Text>
+          <View style={styles.inputContainer}>
+            <Ionicons name="person-outline" size={20} color="#8B78A8" />
+            <TextInput
+              style={styles.input}
+              placeholder="Enter your full name"
+              placeholderTextColor="#A99CB9"
+              value={name}
+              onChangeText={(text) => {
+              const filteredText = text.replace(/[^a-zA-Z\s]/g, "");
+              setName(filteredText);
+              }}
+              autoCapitalize="words"
+            />
+         </View>
 
           <Text style={styles.label}>Email Address</Text>
           <View style={styles.inputContainer}>
